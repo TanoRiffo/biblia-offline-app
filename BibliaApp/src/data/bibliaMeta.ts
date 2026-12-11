@@ -1,0 +1,2 @@
+// ARCHIVO GENERADO AUTOMÁTICAMENTE POR Bible-Builder/build-db.js
+export const BIBLIA_DB_VERSION = '1796869818964';

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "daniel-2-estatua",
+    "title": "La Estatua de Daniel 2 y los Imperios Mundiales",
+    "category": "Profecías",
+    "period": "Profecía de Daniel • Babilonia a Roma",
+    "summary": "Sucesión profética de cuatro imperios mundiales desde Nabucodonosor hasta el establecimiento del Reino eterno de Dios.",
+    "details": "Cabeza de oro: Babilonia (605-539 a.C.). Pecho y brazos de plata: Medo-Persia (539-331 a.C.). Vientre y muslos de bronce: Grecia (331-168 a.C.). Piernas de hierro: Roma (168 a.C.-476 d.C.). Pies de hierro y barro cocido: naciones divididas antes de la piedra cortada sin mano humana (Daniel 2:34-45).",
+    "image": "daniel-2-estatua.jpg",
+    "verses": ["DAN 2:31-45", "DAN 7:1-8"]
+  },
+  {
+    "id": "daniel-7-bestias",
+    "title": "Las Cuatro Bestias de Daniel 7 y el Juicio Celestial",
+    "category": "Profecías",
+    "period": "Profecía de Daniel • ~553 a.C.",
+    "summary": "Visión paralela a Daniel 2 que detalla el surgimiento del cuerno pequeño y el tribunal del Anciano de Días.",
+    "details": "El león alado (Babilonia), el oso levantado de un costado (Medo-Persia), el leopardo de cuatro alas y cuatro cabezas (Grecia) y la cuarta bestia con diez cuernos (Roma), seguidos por el juicio celestial donde se entrega el reino eterno al Hijo del Hombre (Daniel 7:9-14).",
+    "image": "daniel-7-bestias.jpg",
+    "verses": ["DAN 7:1-28", "REV 13:1-4"]
+  },
+  {
+    "id": "daniel-8-9-santuario",
+    "title": "El Carnero, el Macho Cabrío y las 70 Semanas",
+    "category": "Profecías",
+    "period": "Profecía de Daniel • Capítulos 8 y 9",
+    "summary": "Profecía de las 2.300 tardes y mañanas, la purificación del santuario y el tiempo exacto de la venida del Mesías.",
+    "details": "Daniel 8 identifica explícitamente al carnero con Medo-Persia y al macho cabrío con Grecia (vv. 20-21). Daniel 9:24-27 desglosa las 70 semanas (490 años) desde la orden para restaurar Jerusalén hasta el ungimiento y muerte del Mesías Príncipe.",
+    "image": "daniel-8-9-santuario.png",
+    "verses": ["DAN 8:1-14", "DAN 8:20-25", "DAN 9:24-27"]
+  },
+  {
+    "id": "apocalipsis-7-iglesias",
+    "title": "Mapa de las Siete Iglesias de Asia Menor",
+    "category": "Profecías",
+    "period": "Profecía de Apocalipsis • Capítulos 1 al 3",
+    "summary": "Ruta postal romana en la provincia de Asia hacia las siete congregaciones destinatarias del Apocalipsis.",
+    "details": "Desde la isla de Patmos, donde Juan recibió la revelación, las cartas siguen el orden geográfico de la calzada circular romana: Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea.",
+    "image": "apocalipsis-7-iglesias.png",
+    "verses": ["REV 1:9-11", "REV 2:1-29", "REV 3:1-22"]
+  },
+  {
+    "id": "apocalipsis-panorama",
+    "title": "Panorama de Apocalipsis: Sellos, Trompetas y Tres Ángeles",
+    "category": "Profecías",
+    "period": "Profecía de Apocalipsis • Capítulos 6 al 22",
+    "summary": "Desarrollo del gran conflicto entre Cristo y el dragón hasta la restauración de la Tierra Nueva.",
+    "details": "Abarca la apertura del rollo de los siete sellos (Ap. 6), las siete trompetas (Ap. 8-11), la mujer y el dragón (Ap. 12), el mensaje de los tres ángeles previo a la siega final (Ap. 14:6-12), las siete copas y la Nueva Jerusalén (Ap. 21).",
+    "image": "apocalipsis-panorama.jpg",
+    "verses": ["REV 6:1-17", "REV 12:1-17", "REV 14:6-12", "REV 21:1-5"]
+  },
+  {
+    "id": "recorrido-ministerio-jesus",
+    "title": "Geografía del Ministerio de Jesús en Palestina",
+    "category": "Vida y Parábolas",
+    "period": "Evangelios • ~27–31 d.C.",
+    "summary": "Regiones de Judea, Samaria, Galilea, Decápolis y Perea donde Jesús predicó y sanó.",
+    "details": "Muestra el recorrido desde su bautismo en el río Jordán y el desierto de Judea, su ministerio principal alrededor de Galilea (Nazaret, Caná, Capernaúm), su paso por Sicar en Samaria, sus viajes a Tiro, Sidón y Cesarea de Filipo, hasta su subida final a Jerusalén.",
+    "image": "recorrido-ministerio-jesus.jpg",
+    "verses": ["MAT 4:12-25", "LUK 4:14-16", "JHN 4:3-6", "MAT 16:13-16"]
+  },
+  {
+    "id": "mar-galilea-sembrador",
+    "title": "El Mar de Galilea y la Parábola del Sembrador",
+    "category": "Vida y Parábolas",
+    "period": "Evangelios • Mateo 13 y Marcos 4",
+    "summary": "Entorno agrícola y costero junto a Capernaúm donde Jesús enseñó desde una barca.",
+    "details": "Alrededor del lago de Genesaret (Mar de Galilea) convivían caminos pisoteados, terrenos pedregosos con poca tierra, zonas de espinos y tierra fértil en las laderas, ilustrando las cuatro respuestas del corazón humano a la Palabra de Dios.",
+    "image": "mar-galilea-sembrador.png",
+    "verses": ["MAT 13:1-23", "MRK 4:1-20", "LUK 8:4-15"]
+  },
+  {
+    "id": "parabola-buen-samaritano",
+    "title": "Camino de Jerusalén a Jericó (El Buen Samaritano)",
+    "category": "Vida y Parábolas",
+    "period": "Evangelios • Lucas 10:25-37",
+    "summary": "Ruta escarpada y desértica de 27 km conocida en la antigüedad como el 'Camino de Sangre'.",
+    "details": "Desciende abruptamente más de 1.000 metros desde Jerusalén (750 m sobre el nivel del mar) hasta Jericó (250 m bajo el nivel del mar) a través de desfiladeros rocosos ideales para emboscadas de salteadores, contextualizando la parábola de Jesús sobre quién es nuestro prójimo.",
+    "image": "parabola-buen-samaritano.jpg",
+    "verses": ["LUK 10:25-37"]
+  },
+  {
+    "id": "jerusalen-jesus",
+    "title": "Jerusalén en Tiempos de Jesús",
+    "category": "Vida y Parábolas",
+    "period": "Evangelios • Siglo I d.C.",
+    "summary": "Ubicación del Templo, Getsemaní, el estanque de Betesda, el Pretorio y el Gólgota.",
+    "details": "Plano topográfico de la ciudad amurallada en el siglo I: la explanada del Templo, la Fortaleza Antonia, el valle del Cedrón hacia el Monte de los Olivos y Getsemaní, y el lugar de la crucifixión fuera de la puerta de la ciudad (Hebreos 13:12).",
+    "image": "jerusalen-jesus.jpg",
+    "verses": ["MAT 21:10-13", "LUK 19:41-44", "JHN 5:1-9", "JHN 19:17-20"]
+  },
+  {
+    "id": "mundo-patriarcas",
+    "title": "La Media Luna Fértil y el Viaje de Abraham",
+    "category": "Mapas Históricos",
+    "period": "Antiguo Testamento • ~2000 a.C.",
+    "summary": "Recorrido desde Ur de los Caldeos y Harán hasta la tierra de Canaán.",
+    "details": "Ubica los ríos Tigris y Éufrates en Mesopotamia, el llamado de Abraham en Ur, su estadía en Harán y su llegada a Siquem, Betel y Hebrón en Canaán.",
+    "image": "mundo-patriarcas.png",
+    "verses": ["GEN 2:10-14", "GEN 11:31-32", "GEN 12:1-9"]
+  },
+  {
+    "id": "ruta-exodo",
+    "title": "La Ruta del Éxodo y el Monte Sinaí",
+    "category": "Mapas Históricos",
+    "period": "Antiguo Testamento • ~1446 a.C.",
+    "summary": "Salida de Egipto, cruce del Mar Rojo y peregrinación por el desierto hasta Canaán.",
+    "details": "Muestra la tierra de Gosén en el delta del Nilo, el paso hacia la península del Sinaí, el Monte Sinaí (Horeb) donde Israel recibió los Diez Mandamientos y el recorrido hacia Cades-barnea.",
+    "image": "ruta-exodo.jpg",
+    "verses": ["EXO 12:37-42", "EXO 14:21-31", "EXO 19:1-6", "NUM 33:1-15"]
+  },
+  {
+    "id": "tabernaculo-plano",
+    "title": "Plano del Tabernáculo en el Desierto",
+    "category": "Templo y Santuario",
+    "period": "Antiguo Testamento • Éxodo 25–40",
+    "summary": "Distribución del Atrio, el Lugar Santo y el Lugar Santísimo según el modelo mostrado a Moisés.",
+    "details": "En el Atrio: altar del holocausto y fuente de bronce. En el Lugar Santo: candelabro de siete brazos, mesa de los panes de la proposición y altar del incienso. Detrás del velo, en el Lugar Santísimo: el Arca del Pacto con las tablas de la Ley (Hebreos 9:1-5).",
+    "image": "tabernaculo-plano.png",
+    "verses": ["EXO 25:8-22", "EXO 26:31-37", "HEB 9:1-12"]
+  },
+  {
+    "id": "templo-salomon",
+    "title": "Diseño del Templo de Salomón en Jerusalén",
+    "category": "Templo y Santuario",
+    "period": "Antiguo Testamento • ~960 a.C.",
+    "summary": "Estructura arquitectónica del primer templo edificado en el Monte Moriah.",
+    "details": "Conservó las proporciones duplicadas del Tabernáculo: el pórtico (Ulam) con las columnas Jaquín y Boaz, el Lugar Santo (Hekal) con diez candelabros y mesas, el Lugar Santísimo (Debir) recubierto de oro puro y el mar de bronce en el atrio.",
+    "image": "templo-salomon.png",
+    "verses": ["1KI 6:1-38", "2CH 3:1-17"]
+  },
+  {
+    "id": "doce-tribus",
+    "title": "Reparto de las Doce Tribus de Israel",
+    "category": "Mapas Históricos",
+    "period": "Antiguo Testamento • ~1400 a.C.",
+    "summary": "Herencia territorial de cada tribu a ambos lados del río Jordán.",
+    "details": "División de Canaán bajo el liderazgo de Josué: Rubén, Gad y media tribu de Manasés al este del Jordán; Judá, Benjamín, Efraín, Dan, Simeón, Isacar, Zabulón, Aser, Neftalí y la otra media tribu de Manasés al oeste, junto con las seis ciudades de refugio.",
+    "image": "doce-tribus.png",
+    "verses": ["JOS 13:7-14", "JOS 14:1-5", "JOS 20:7-9"]
+  },
+  {
+    "id": "reino-dividido",
+    "title": "El Reino Dividido: Israel (Norte) y Judá (Sur)",
+    "category": "Mapas Históricos",
+    "period": "Antiguo Testamento • ~930–586 a.C.",
+    "summary": "División tras la muerte de Salomón entre las diez tribus del norte y el reino de Judá.",
+    "details": "El Reino del Norte (Israel) tuvo su capital en Siquem y luego en Samaria hasta la deportación asiria en 722 a.C. El Reino del Sur (Judá) mantuvo su capital en Jerusalén y el templo hasta la caída ante Babilonia en 586 a.C.",
+    "image": "reino-dividido.png",
+    "verses": ["1KI 12:16-25", "2KI 17:5-6", "2KI 25:1-11"]
+  },
+  {
+    "id": "exilio-regreso-esdras",
+    "title": "El Exilio Babilónico y el Regreso a Jerusalén",
+    "category": "Mapas Históricos",
+    "period": "Antiguo Testamento • ~605–445 a.C.",
+    "summary": "Rutas de deportación hacia Babilonia y los tres retornos bajo Zorobabel, Esdras y Nehemías.",
+    "details": "Cumpliendo la profecía de Jeremías de 70 años, el decreto de Ciro permitió el regreso desde Babilonia por la ruta del Éufrates hacia Jerusalén para reedificar el templo y los muros de la ciudad.",
+    "image": "exilio-regreso-esdras.png",
+    "verses": ["JER 25:11-12", "EZR 1:1-4", "EZR 7:6-10", "NEH 2:1-8"]
+  },
+  {
+    "id": "viajes-pablo",
+    "title": "Los Viajes Misioneros del Apóstol Pablo",
+    "category": "Mapas Históricos",
+    "period": "Nuevo Testamento • ~46–62 d.C.",
+    "summary": "Expansión del evangelio por Chipre, Asia Menor, Grecia y Roma.",
+    "details": "Trazado de los tres viajes misioneros desde Antioquía de Siria hacia Galacia, Éfeso, Filipos, Tesalónica, Atenas y Corinto, más el viaje final como prisionero hasta Roma.",
+    "image": "viajes-pablo.png",
+    "verses": ["ACT 13:1-5", "ACT 16:6-12", "ACT 17:16-22", "ACT 28:11-16"]
+  }
+]

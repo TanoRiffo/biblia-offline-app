@@ -1,0 +1,17 @@
+﻿node_modules/
+.expo/
+dist/
+web-build/
+*.log
+*.keystore
+
+BibliaApp/android/
+BibliaApp/ios/
+
+Bible-Builder/data/*/*.json
+!Bible-Builder/data/*/meta.json
+!Bible-Builder/data/universal-headings.json
+Bible-Builder/anexos/raw-images/
+
+.DS_Store
+Thumbs.db
