@@ -13,7 +13,7 @@ Aplicación móvil **100% offline** desarrollada en **React Native, Expo y TypeS
 ## Probar la Aplicación
 
 * **Descargar APK para Android (v1.0.0):** [Descargar BibliaApp-v1.0.0.apk](https://github.com/TanoRiffo/biblia-offline-app/releases/latest/download/BibliaApp-v1.0.0.apk)
-* **Probar en Emulador Web (sin instalar):** [Abrir Demo en Appetize.io](https://appetize.io/app/TU_ID_DE_APPETIZE)
+* **Probar en Emulador Web (sin instalar):** [Abrir Demo en Appetize.io](https://appetize.io/app/b_2vd3bao6qhw2g34okvhhnxeidm)
 
 ---
 
